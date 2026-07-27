@@ -1,4 +1,4 @@
-package net.marmar.kawsarimpuy.datagen.model;
+package net.marmar.kawsarimpuy.client.model.block;
 
 import net.marmar.kawsarimpuy.Kawsarimpuy;
 import net.marmar.kawsarimpuy.block.KawBlocks;

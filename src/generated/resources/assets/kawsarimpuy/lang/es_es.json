@@ -5,8 +5,15 @@
   "block.kawsarimpuy.chiseled_polished_andesite": "Andesita pulida cincelada",
   "block.kawsarimpuy.chiseled_polished_diorite": "Diorita pulida cincelada",
   "block.kawsarimpuy.chiseled_polished_granite": "Granito pulido cincelado",
-  "building_blocks": "Wasi Ruway Bloque",
-  "food": "Mikuna",
+  "entity.kawsarimpuy.puma": "Puma",
   "item.kawsarimpuy.cooked_llama_meat": "Llama asada",
-  "item.kawsarimpuy.llama_meat": "Carne de llama"
+  "item.kawsarimpuy.llama_meat": "Carne de llama",
+  "item.kawsarimpuy.puma_spawn_egg": "Puma",
+  "sound.kawsarimpuy.puma_ambient": "Puma gruñendo",
+  "sound.kawsarimpuy.puma_death": "Puma muriendo",
+  "sound.kawsarimpuy.puma_hurt": "Puma lastimado",
+  "sound.kawsarimpuy.puma_step": "Puma caminando",
+  "tab.kawsarimpuy.building_blocks": "Wasi Ruway Bloque",
+  "tab.kawsarimpuy.food": "Mikuna",
+  "tab.kawsarimpuy.spawn_eggs": "Uhukuna"
 }

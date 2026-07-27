@@ -45,6 +45,7 @@ public class KawBlocks {
     }
 
     public static void register(IEventBus eventBus){
+        Kawsarimpuy.LOGGER.info("Registering Kawsarimpuy blocks...");
         BLOCKS.register(eventBus);
     }
 }

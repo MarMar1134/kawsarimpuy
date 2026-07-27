@@ -1,0 +1,35 @@
+{
+  "puma_ambient": {
+    "subtitles": "sound.kawsarimpuy.puma_ambient",
+    "sounds": [
+      "kawsarimpuy:entity/puma/puma_idle1",
+      "kawsarimpuy:entity/puma/puma_idle2",
+      "kawsarimpuy:entity/puma/puma_idle3",
+      "kawsarimpuy:entity/puma/puma_idle4"
+    ]
+  },
+  "puma_step": {
+    "subtitles": "sound.kawsarimpuy.puma_step",
+    "sounds": [
+      "kawsarimpuy:entity/puma/puma_step1",
+      "kawsarimpuy:entity/puma/puma_step2",
+      "kawsarimpuy:entity/puma/puma_step3",
+      "kawsarimpuy:entity/puma/puma_step4"
+    ]
+  },
+  "puma_hurt": {
+    "subtitles": "sound.kawsarimpuy.puma_hurt",
+    "sounds": [
+      "kawsarimpuy:entity/puma/puma_hurt1",
+      "kawsarimpuy:entity/puma/puma_hurt2",
+      "kawsarimpuy:entity/puma/puma_hurt3",
+      "kawsarimpuy:entity/puma/puma_hurt4"
+    ]
+  },
+  "puma_death": {
+    "subtitles": "sound.kawsarimpuy.puma_death",
+    "sounds": [
+      "kawsarimpuy:entity/puma/puma_death"
+    ]
+  }
+}

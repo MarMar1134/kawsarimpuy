@@ -1,4 +1,4 @@
-package net.marmar.kawsarimpuy.datagen.model;
+package net.marmar.kawsarimpuy.client.model.item;
 
 import net.marmar.kawsarimpuy.Kawsarimpuy;
 import net.marmar.kawsarimpuy.item.KawItems;
@@ -18,11 +18,12 @@ public class KawItemModelProvider extends ItemModelProvider {
 
     @Override
     protected void registerModels() {
+        //Spawn eggs
+        spawnEggItem(KawItems.PUMA_SPAWN_EGG);
+
         //Food
         simpleItem(KawItems.LLAMA_MEAT);
         simpleItem(KawItems.COOKED_LLAMA_MEAT);
-
-
     }
 
     private ItemModelBuilder simpleItem(RegistryObject<Item> item){
