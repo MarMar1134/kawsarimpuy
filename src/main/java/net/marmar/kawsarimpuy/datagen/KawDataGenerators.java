@@ -8,6 +8,7 @@ import net.marmar.kawsarimpuy.datagen.loot.KawLootTableProvider;
 import net.marmar.kawsarimpuy.client.model.block.KawBlockStateProvider;
 import net.marmar.kawsarimpuy.client.model.item.KawItemModelProvider;
 import net.marmar.kawsarimpuy.datagen.recipe.KawRecipeProvider;
+import net.marmar.kawsarimpuy.datagen.tag.KawBiomeTagGenerator;
 import net.marmar.kawsarimpuy.datagen.tag.KawBlockTagGenerator;
 import net.marmar.kawsarimpuy.datagen.tag.KawItemTagGenerator;
 import net.minecraft.core.HolderLookup;
@@ -43,6 +44,7 @@ public class KawDataGenerators {
                 new KawBlockTagGenerator(packOutput, lookupProvider, existingFileHelper));
         generator.addProvider(event.includeServer(), new KawItemTagGenerator(packOutput, lookupProvider, blockTagGenerator.contentsGetter(),
                 existingFileHelper));
+        generator.addProvider(event.includeServer(), new KawBiomeTagGenerator(packOutput, lookupProvider, existingFileHelper));
 
         //Lang
         generator.addProvider(event.includeClient(), new EnglishLangProvider(packOutput));
