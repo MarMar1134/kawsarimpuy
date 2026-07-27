@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "chiseled_granite",
+  "key": {
+    "#": {
+      "item": "minecraft:granite_slab"
+    }
+  },
+  "pattern": [
+    "#",
+    "#"
+  ],
+  "result": {
+    "item": "kawsarimpuy:chiseled_granite"
+  },
+  "show_notification": true
+}

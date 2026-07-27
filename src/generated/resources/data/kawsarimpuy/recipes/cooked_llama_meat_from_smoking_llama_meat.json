@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 100,
+  "experience": 0.35,
+  "group": "llama_meat",
+  "ingredient": {
+    "item": "kawsarimpuy:llama_meat"
+  },
+  "result": "kawsarimpuy:cooked_llama_meat"
+}

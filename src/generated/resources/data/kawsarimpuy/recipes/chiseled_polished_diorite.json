@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "chiseled_polished_diorite",
+  "key": {
+    "#": {
+      "item": "minecraft:polished_diorite_slab"
+    }
+  },
+  "pattern": [
+    "#",
+    "#"
+  ],
+  "result": {
+    "item": "kawsarimpuy:chiseled_polished_diorite"
+  },
+  "show_notification": true
+}
